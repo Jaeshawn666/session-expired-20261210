@@ -4,6 +4,7 @@
 // Writes the entry text to /output/entry.txt. Deterministic: the same bytes
 // on every run. Gate: UTF-8 text, 1 to 199 characters, exactly one line,
 // no links, no wallet addresses.
+// Verified output: 102 characters (102 bytes UTF-8, re-verified Dec 10, 2026).
 //
 // Run outside the grader's container with:
 //   mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
